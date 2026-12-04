@@ -38,7 +38,7 @@ Knowing which regime you are in, and where the switch happens, is what lets engi
 
 Two manometers are there to cover two ranges. For the same pressure difference, the mercury column moves about **12.6 times less** than the water column, because
 
-$$\Delta p = \rho_w\, g\, \Delta h_{water} = (\rho_{Hg} - \rho_w)\, g\, \Delta h_{Hg} \quad\Rightarrow\quad \frac{\Delta h_{water}}{\Delta h_{Hg}} = \frac{13\,600 - 1\,000}{1\,000} \approx 12.6$$
+$$\Delta p = \rho_w\thinspace g\thinspace \Delta h_{water} = (\rho_{Hg} - \rho_w)\thinspace g\thinspace \Delta h_{Hg} \quad\Rightarrow\quad \frac{\Delta h_{water}}{\Delta h_{Hg}} = \frac{13\thinspace 600 - 1\thinspace 000}{1\thinspace 000} \approx 12.6$$
 
 So the water/air manometer gives fine resolution for small losses, and the mercury one takes over when the water column would overflow.
 
@@ -57,12 +57,12 @@ The height of the outlet tube also matters: it sets the available head between t
 
 | Quantity | Formula |
 |---|---|
-| Volume flow rate | $Q = \dfrac{m}{\rho\, t}$ |
+| Volume flow rate | $Q = \dfrac{m}{\rho\thinspace t}$ |
 | Mean velocity | $U = \dfrac{Q}{S}, \quad S = \dfrac{\pi D^2}{4}$ |
 | Reynolds number | $Re_D = \dfrac{U D}{\nu}$ |
 | Linear head loss | $i = \dfrac{\Delta h}{L}$ |
-| Head-loss coefficient | $\psi = \dfrac{2 g D\, i}{U^2}$ (the Darcy friction factor in most textbooks) |
-| Theory | Poiseuille $\psi = 64/Re_D$ · Blasius $\psi = 0.316\, Re_D^{-1/4}$ |
+| Head-loss coefficient | $\psi = \dfrac{2 g D\thinspace i}{U^2}$ (the Darcy friction factor in most textbooks) |
+| Theory | Poiseuille $\psi = 64/Re_D$ · Blasius $\psi = 0.316\thinspace Re_D^{-1/4}$ |
 
 On log-log axes both laws are straight lines: slope −1 for Poiseuille and −1/4 for Blasius. That is the easiest way to see which law the data follow.
 
@@ -135,7 +135,7 @@ Fitting a straight line to ln ψ against ln Re gives ψ = K·Reⁿ:
 **The upper points are not fully turbulent.** ψ reaches a minimum of about 0.045 near Re ≈ 1,960 and then rises. A smooth pipe in fully developed turbulence would show ψ slowly *decreasing* (Blasius). Three explanations are possible, and our data cannot separate them:
 
 1. the flow is still **transitional**: intermittent puffs of turbulence add losses;
-2. the flow is **not fully developed** between the taps. A rough rule for laminar entrance length is $L_e \approx 0.06\, Re\, D$, which gives about 0.19 m at Re = 1,071 and 0.50 m at Re = 2,780. That is the same order as our 0.524 m tap spacing. We did not record how far the first tap is from the inlet, so this stays a hypothesis;
+2. the flow is **not fully developed** between the taps. A rough rule for laminar entrance length is $L_e \approx 0.06\thinspace Re\thinspace D$, which gives about 0.19 m at Re = 1,071 and 0.50 m at Re = 2,780. That is the same order as our 0.524 m tap spacing. We did not record how far the first tap is from the inlet, so this stays a hypothesis;
 3. at 3 mm diameter, small **wall roughness or imperfections** are not negligible relative to D.
 
 ## Re-analysis of the excluded mercury reading
@@ -144,7 +144,7 @@ The last point (651 g in 87 s) was read on the mercury manometer: 39.5 mm. In th
 
 The reading itself was fine; only the conversion was missing. A mercury column must be multiplied by about 12.6 to get the equivalent water column:
 
-$$\Delta h_{water} = 39.5 \times \frac{13\,600 - 999}{999} \approx 498 \text{ mm} \quad\Rightarrow\quad Re \approx 3\,180,\ \ \psi \approx 0.050$$
+$$\Delta h_{water} = 39.5 \times \frac{13\thinspace 600 - 999}{999} \approx 498 \text{ mm} \quad\Rightarrow\quad Re \approx 3\thinspace 180,\ \ \psi \approx 0.050$$
 
 This point lands right next to points 9 and 10, about 18 % above Blasius (0.042). It does not change any conclusion, but it extends the data to Re ≈ 3,200 and supports the reading that the flow was still transitional there. This correction is mine, made while writing this page; it was not part of the submitted report.
 
@@ -152,7 +152,7 @@ This point lands right next to points 9 and 10, about 18 % above Blasius (0.042)
 
 We had no instrument specifications, so we assumed ±1 mm per meniscus reading, ±1 g on the balance and ±1 s on the stopwatch. Because ψ ∝ Δh / U² and U ∝ m / t:
 
-$$\frac{\delta\psi}{\psi} = \sqrt{\left(\frac{\sqrt{2}\cdot 1\,\text{mm}}{\Delta h}\right)^2 + \left(\frac{2\,\delta m}{m}\right)^2 + \left(\frac{2\,\delta t}{t}\right)^2}$$
+$$\frac{\delta\psi}{\psi} = \sqrt{\left(\frac{\sqrt{2}\cdot 1\thinspace \text{mm}}{\Delta h}\right)^2 + \left(\frac{2\thinspace \delta m}{m}\right)^2 + \left(\frac{2\thinspace \delta t}{t}\right)^2}$$
 
 | Point | Δh (mm) | Relative uncertainty on ψ |
 |---|---|---|
