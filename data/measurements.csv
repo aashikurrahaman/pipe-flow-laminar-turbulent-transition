@@ -1,0 +1,12 @@
+point,mass_g,time_s,manometer,reading_A_mm,reading_B_mm,included_in_submitted_report
+1,429,1012,water/air,326.75,315.25,yes
+2,290,392,water/air,334.75,316.25,yes
+3,311,287,water/air,342.75,314.25,yes
+4,331,226,water/air,350.75,311.25,yes
+5,508,264,water/air,359.75,305.25,yes
+6,689,273,water/air,366.75,299.25,yes
+7,787,210,water/air,388.75,271.25,yes
+8,825,179,water/air,412.75,240.25,yes
+9,935,168,water/air,468.75,173.25,yes
+10,904,138,water/air,522.75,101.25,yes
+11,651,87,mercury/water,317.25,356.75,no

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+  <rect width="820" height="400" fill="white"/>
+  <text x="410" y="26" text-anchor="middle" font-size="16" font-weight="600" fill="#222">Pipe-friction test rig (simplified, not to scale)</text>
+
+  <!-- constant-head reservoir -->
+  <rect x="30" y="70" width="110" height="140" fill="#eef5fb" stroke="#555"/>
+  <rect x="31" y="110" width="108" height="99" fill="#cfe3f5"/>
+  <line x1="31" y1="110" x2="139" y2="110" stroke="#1f6fb2" stroke-width="2"/>
+  <text x="85" y="62" text-anchor="middle" fill="#222">Constant-head tank</text>
+  <text x="85" y="160" text-anchor="middle" fill="#1f4e79" font-size="12">level kept fixed</text>
+
+  <!-- test pipe -->
+  <rect x="140" y="246" width="520" height="10" fill="#cfe3f5" stroke="#555"/>
+  <line x1="140" y1="205" x2="140" y2="246" stroke="#555"/>
+  <line x1="130" y1="205" x2="130" y2="256" stroke="#555"/>
+  <line x1="130" y1="256" x2="140" y2="256" stroke="#555"/>
+  <path d="M 200 251 l 22 0 m -6 -5 l 6 5 l -6 5" stroke="#1f6fb2" stroke-width="2" fill="none"/>
+  <text x="400" y="282" text-anchor="middle" fill="#222">Horizontal test pipe, inner diameter D = 3 mm</text>
+
+  <!-- pressure taps -->
+  <line x1="260" y1="246" x2="260" y2="140" stroke="#555" stroke-width="2"/>
+  <line x1="540" y1="246" x2="540" y2="140" stroke="#555" stroke-width="2"/>
+  <circle cx="260" cy="246" r="4" fill="#d9772b"/>
+  <circle cx="540" cy="246" r="4" fill="#d9772b"/>
+  <text x="260" y="236" text-anchor="end" fill="#d9772b" dx="-8">Tap A</text>
+  <text x="540" y="236" text-anchor="start" fill="#d9772b" dx="8">Tap B</text>
+  <line x1="260" y1="310" x2="540" y2="310" stroke="#444"/>
+  <line x1="260" y1="302" x2="260" y2="318" stroke="#444"/>
+  <line x1="540" y1="302" x2="540" y2="318" stroke="#444"/>
+  <text x="400" y="330" text-anchor="middle" fill="#222">L = 524 mm between taps</text>
+
+  <!-- manometer board -->
+  <rect x="300" y="50" width="200" height="90" fill="#fafafa" stroke="#888" stroke-dasharray="4 3"/>
+  <line x1="260" y1="140" x2="300" y2="120" stroke="#555"/>
+  <line x1="540" y1="140" x2="500" y2="120" stroke="#555"/>
+  <rect x="330" y="62" width="8" height="70" fill="none" stroke="#555"/>
+  <rect x="352" y="62" width="8" height="70" fill="none" stroke="#555"/>
+  <rect x="331" y="80" width="6" height="51" fill="#cfe3f5"/>
+  <rect x="353" y="104" width="6" height="27" fill="#cfe3f5"/>
+  <rect x="440" y="62" width="8" height="70" fill="none" stroke="#555"/>
+  <rect x="462" y="62" width="8" height="70" fill="none" stroke="#555"/>
+  <rect x="441" y="118" width="6" height="13" fill="#9aa0a6"/>
+  <rect x="463" y="114" width="6" height="17" fill="#9aa0a6"/>
+  <line x1="372" y1="80" x2="372" y2="104" stroke="#d9772b"/>
+  <text x="378" y="96" fill="#d9772b" font-size="12">&#916;h</text>
+  <text x="345" y="46" text-anchor="middle" fill="#222" font-size="12">water / air</text>
+  <text x="455" y="46" text-anchor="middle" fill="#222" font-size="12">mercury / water</text>
+
+  <!-- valve and outlet -->
+  <polygon points="660,240 680,251 660,262" fill="#fff" stroke="#555"/>
+  <polygon points="700,240 680,251 700,262" fill="#fff" stroke="#555"/>
+  <text x="680" y="232" text-anchor="middle" fill="#222">Valve</text>
+  <path d="M 700 251 L 740 251 L 740 300" fill="none" stroke="#555" stroke-width="3"/>
+  <rect x="715" y="305" width="50" height="45" fill="#eef5fb" stroke="#555"/>
+  <rect x="716" y="325" width="48" height="24" fill="#cfe3f5"/>
+  <rect x="700" y="350" width="80" height="12" fill="#ddd" stroke="#555"/>
+  <text x="740" y="382" text-anchor="middle" fill="#222">Beaker on balance</text>
+  <text x="740" y="398" text-anchor="middle" fill="#555" font-size="12">Q = m / (&#961; t)</text>
+</svg>

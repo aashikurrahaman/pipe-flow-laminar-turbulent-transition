@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+<defs><clipPath id="area"><rect x="80" y="50" width="650" height="380"/></clipPath></defs>
+<rect width="760" height="500" fill="white"/>
+<text x="380.0" y="28" text-anchor="middle" font-size="16" font-weight="600" fill="#222">Friction coefficient against Reynolds number (log-log)</text>
+<line x1="80.0" y1="50" x2="80.0" y2="430" stroke="#e3e3e3"/>
+<text x="80.0" y="450" text-anchor="middle" fill="#444">100</text>
+<line x1="195.2" y1="50" x2="195.2" y2="430" stroke="#e3e3e3"/>
+<text x="195.2" y="450" text-anchor="middle" fill="#444">200</text>
+<line x1="347.4" y1="50" x2="347.4" y2="430" stroke="#e3e3e3"/>
+<text x="347.4" y="450" text-anchor="middle" fill="#444">500</text>
+<line x1="462.6" y1="50" x2="462.6" y2="430" stroke="#e3e3e3"/>
+<text x="462.6" y="450" text-anchor="middle" fill="#444">1000</text>
+<line x1="577.8" y1="50" x2="577.8" y2="430" stroke="#e3e3e3"/>
+<text x="577.8" y="450" text-anchor="middle" fill="#444">2000</text>
+<line x1="730.0" y1="50" x2="730.0" y2="430" stroke="#e3e3e3"/>
+<text x="730.0" y="450" text-anchor="middle" fill="#444">5000</text>
+<line x1="80" y1="430.0" x2="730" y2="430.0" stroke="#e3e3e3"/>
+<text x="72" y="434.0" text-anchor="end" fill="#444">0.01</text>
+<line x1="80" y1="365.7" x2="730" y2="365.7" stroke="#e3e3e3"/>
+<text x="72" y="369.7" text-anchor="end" fill="#444">0.02</text>
+<line x1="80" y1="280.6" x2="730" y2="280.6" stroke="#e3e3e3"/>
+<text x="72" y="284.6" text-anchor="end" fill="#444">0.05</text>
+<line x1="80" y1="216.3" x2="730" y2="216.3" stroke="#e3e3e3"/>
+<text x="72" y="220.3" text-anchor="end" fill="#444">0.1</text>
+<line x1="80" y1="152.0" x2="730" y2="152.0" stroke="#e3e3e3"/>
+<text x="72" y="156.0" text-anchor="end" fill="#444">0.2</text>
+<line x1="80" y1="66.9" x2="730" y2="66.9" stroke="#e3e3e3"/>
+<text x="72" y="70.9" text-anchor="end" fill="#444">0.5</text>
+<rect x="80" y="50" width="650" height="380" fill="none" stroke="#888"/>
+<text x="405.0" y="480" text-anchor="middle" fill="#222">Reynolds number Re_D</text>
+<text transform="translate(22 240.0) rotate(-90)" text-anchor="middle" fill="#222">Linear head-loss coefficient ψ</text>
+<polyline points="80.0,44.0 95.8,52.9 111.7,61.7 127.5,70.5 143.3,79.4 159.2,88.2 175.0,97.1 190.9,105.9 206.7,114.8 222.5,123.6 238.4,132.5 254.2,141.3 270.0,150.2 285.9,159.0 301.7,167.9 317.5,176.7 333.4,185.5 349.2,194.4 365.1,203.2 380.9,212.1 396.7,220.9 412.6,229.8 428.4,238.6 444.2,247.5 460.1,256.3 475.9,265.2 491.7,274.0 507.6,282.8 523.4,291.7 539.3,300.5 555.1,309.4 570.9,318.2 586.8,327.1 602.6,335.9 618.4,344.8 634.3,353.6 650.1,362.5 665.9,371.3 681.8,380.2 697.6,389.0 713.4,397.8 729.3,406.7 745.1,415.5 761.0,424.4 776.8,433.2 792.6,442.1" fill="none" stroke="#d9772b" stroke-width="2" clip-path="url(#area)"/>
+<line x1="525" y1="64" x2="550" y2="64" stroke="#d9772b" stroke-width="2"/>
+<text x="558" y="68" fill="#222">Poiseuille 64/Re</text>
+<polyline points="80.0,216.4 95.8,218.6 111.7,220.8 127.5,223.0 143.3,225.2 159.2,227.4 175.0,229.6 190.9,231.8 206.7,234.1 222.5,236.3 238.4,238.5 254.2,240.7 270.0,242.9 285.9,245.1 301.7,247.3 317.5,249.5 333.4,251.7 349.2,254.0 365.1,256.2 380.9,258.4 396.7,260.6 412.6,262.8 428.4,265.0 444.2,267.2 460.1,269.4 475.9,271.6 491.7,273.9 507.6,276.1 523.4,278.3 539.3,280.5 555.1,282.7 570.9,284.9 586.8,287.1 602.6,289.3 618.4,291.6 634.3,293.8 650.1,296.0 665.9,298.2 681.8,300.4 697.6,302.6 713.4,304.8 729.3,307.0 745.1,309.2 761.0,311.5 776.8,313.7 792.6,315.9" fill="none" stroke="#7a7a7a" stroke-width="2" stroke-dasharray="6 4" clip-path="url(#area)"/>
+<line x1="525" y1="84" x2="550" y2="84" stroke="#7a7a7a" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="558" y="88" fill="#222">Blasius 0.316 Re^-1/4</text>
+<circle cx="177.6" cy="97.8" r="5" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="270.1" cy="157.0" r="5" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="333.5" cy="187.8" r="5" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="383.6" cy="213.4" r="5" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="428.9" cy="234.2" r="5" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="474.0" cy="264.7" r="5" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="539.7" cy="286.6" r="5" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="574.1" cy="289.4" r="5" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="605.4" cy="274.5" r="5" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="632.5" cy="271.8" r="5" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="538" cy="104" r="5" fill="#1f6fb2" stroke="#1f6fb2" stroke-width="2"/>
+<text x="558" y="108" fill="#222">Measured (water/air)</text>
+<circle cx="654.6" cy="280.9" r="5" fill="white" stroke="#1f6fb2" stroke-width="2"/>
+<circle cx="538" cy="124" r="5" fill="white" stroke="#1f6fb2" stroke-width="2"/>
+<text x="558" y="128" fill="#222">Mercury point, corrected</text>
+</svg>
