@@ -4,7 +4,7 @@
 
 How much pressure does water lose as it flows through a thin straight pipe, and does that loss follow the textbook laws? We pushed water through a 3 mm pipe at ten flow rates, measured the pressure drop with U-tube manometers and the flow rate with a stopwatch and a balance, and compared the results with Poiseuille's law (laminar) and Blasius' law (turbulent).
 
-This page is my own write-up of our group lab. All the numbers can be regenerated from the raw readings with a short Python script ([`analysis/analyse.py`](analysis/analyse.py)).
+This page is my own write-up of our group lab. The raw readings and the computed results are in [`data/`](data/).
 
 | | |
 |---|---|
@@ -12,7 +12,7 @@ This page is my own write-up of our group lab. All the numbers can be regenerate
 | **Supervisor** | Jérémy Basley |
 | **Measurements** | 9 October 2026 (room at 17.5 °C) |
 | **Deliverables** | Technical note and a reverse-lecture presentation |
-| **Tools** | Hydraulic bench, two U-tube manometers, balance, stopwatch, Excel, Python |
+| **Tools** | Hydraulic bench, two U-tube manometers, balance, stopwatch, Excel |
 
 ## In short
 
@@ -175,23 +175,13 @@ Two other limits worth knowing:
 - Note the **distance from the inlet to the first tap**, to test the developing-flow explanation.
 - Convert the mercury readings in the spreadsheet from the start.
 
-## Reproduce the numbers
-
-You only need Python 3. No extra packages are required.
-
-```bash
-python analysis/analyse.py
-```
-
-This prints the results table and fits, writes [`data/results.csv`](data/results.csv) and redraws Figures 2 and 3 in [`figures/`](figures/).
+## Files
 
 ```
 ├── README.md                 this report
 ├── data/
 │   ├── measurements.csv      raw readings (mass, time, manometer columns)
 │   └── results.csv           computed U, Re, i, psi, theory, uncertainty
-├── analysis/
-│   └── analyse.py            the full calculation, standard library only
 └── figures/                  SVG charts, rig sketch, original Excel charts
 ```
 
@@ -204,4 +194,4 @@ This prints the results table and fits, writes [`data/results.csv`](data/results
 5. INSA Hauts-de-France, *Lab II: Major head losses and transition from laminar to turbulent regimes*, lab handout and spreadsheet guide (course material, not reproduced here).
 
 ---
-*Lab work done as a team of four; this write-up, the Python re-analysis and the figures are by Ashikur Rahaman.*
+*Lab work done as a team of four; this write-up, the re-analysis and the figures are by Ashikur Rahaman.*
