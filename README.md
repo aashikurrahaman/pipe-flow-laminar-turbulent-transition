@@ -167,14 +167,6 @@ Two other limits worth knowing:
 - **Water temperature.** We used ν ≈ 1.0 × 10⁻⁶ m²/s (water at about 20 °C), but the room was at 17.5 °C and we did not measure the water itself. At 17.5 °C, ν is about 6–7 % higher, which would lower every Re by the same amount. ψ itself does not depend on ν, but its comparison with 64/Re does.
 - **Ten points.** Only two points fall in the interesting range between Re 1,100 and 2,000.
 
-## If I ran it again
-
-- Put five or six extra points **between Re 1,100 and 2,000**, where the transition happens.
-- **Repeat each flow rate** two or three times to measure scatter instead of assuming it.
-- Measure the **water temperature** in the tank.
-- Note the **distance from the inlet to the first tap**, to test the developing-flow explanation.
-- Convert the mercury readings in the spreadsheet from the start.
-
 ## Files
 
 ```
