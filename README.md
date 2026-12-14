@@ -4,7 +4,7 @@
 
 How much pressure does water lose as it flows through a thin straight pipe, and does that loss follow the textbook laws? We pushed water through a 3 mm pipe at ten flow rates, measured the pressure drop with U-tube manometers and the flow rate with a stopwatch and a balance, and compared the results with Poiseuille's law (laminar) and Blasius' law (turbulent).
 
-This page is my own write-up of our group lab. The raw readings and the computed results are in [`data/`](data/).
+This page is my own write-up of our group lab.
 
 | | |
 |---|---|
@@ -72,8 +72,6 @@ On log-log axes both laws are straight lines: slope −1 for Poiseuille and −1
 Constants: D = 3 mm, L = 524 mm, ρ = 999 kg/m³, g = 9.81 m/s², ν = 1.0 × 10⁻⁶ m²/s, atmospheric pressure 101,500 Pa.
 
 ## Data and Processing
-
-All readings are in [`data/measurements.csv`](data/measurements.csv).
 
 | # | Water collected (g) | Time (s) | Column A (mm) | Column B (mm) | Δh (mm water) |
 |---|---|---|---|---|---|
@@ -169,16 +167,6 @@ The manometer reading dominates at low flow, where the whole loss is only about 
 Two other limits worth knowing:
 - **Water temperature.** We used ν ≈ 1.0 × 10⁻⁶ m²/s (water at about 20 °C), but the room was at 17.5 °C and we did not measure the water itself. At 17.5 °C, ν is about 6–7 % higher, which would lower every Re by the same amount. ψ itself does not depend on ν, but its comparison with 64/Re does.
 - **Ten points.** Only two points fall in the interesting range between Re 1,100 and 2,000.
-
-## Files
-
-```
-├── README.md                 this report
-├── data/
-│   ├── measurements.csv      raw readings (mass, time, manometer columns)
-│   └── results.csv           computed U, Re, i, psi, theory, uncertainty
-└── figures/                  SVG charts, rig sketch, original Excel charts
-```
 
 ## References
 
