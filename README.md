@@ -14,7 +14,7 @@ This page is my own write-up of our group lab. The raw readings and the computed
 | **Deliverables** | Technical note and a reverse-lecture presentation |
 | **Tools** | Hydraulic bench, two U-tube manometers, balance, stopwatch, Excel |
 
-## Key results
+## Summary – conclusion
 
 | Regime | Reynolds number | What our data show |
 |---|---|---|
@@ -24,7 +24,7 @@ This page is my own write-up of our group lab. The raw readings and the computed
 
 One reading the group had excluded fits the same picture once it is converted correctly; see [Re-analysis of the excluded mercury reading](#re-analysis-of-the-excluded-mercury-reading).
 
-## Background
+## Objectives
 
 Every metre of pipe costs pumping power. Wall friction turns part of the flow's mechanical energy into heat, and the pressure drop it causes (the *major head loss*, or *pertes de charge régulières* in French) has to be supplied by a pump. How that loss grows with flow rate depends on the regime:
 
@@ -33,7 +33,7 @@ Every metre of pipe costs pumping power. Wall friction turns part of the flow's 
 
 Knowing which regime you are in, and where the switch happens, is what lets engineers size pumps, cooling circuits and fuel lines.
 
-## The rig
+## Experimental setup
 
 ![Simplified sketch of the test rig](figures/rig_schematic.svg)
 
@@ -45,7 +45,7 @@ $$\Delta p = \rho_w\thinspace g\thinspace \Delta h_{water} = (\rho_{Hg} - \rho_w
 
 So the water/air manometer gives fine resolution for small losses, and the mercury one takes over when the water column would overflow.
 
-### Test procedure
+### Experimental Protocol
 
 1. Checked that the tank level was steady, then purged both manometers until the menisci matched with no flow.
 2. Opened the valve to its smallest setting and waited until the manometer levels stopped drifting.
@@ -56,7 +56,7 @@ So the water/air manometer gives fine resolution for small losses, and the mercu
 
 The height of the outlet tube also matters: it sets the available head between the tank and the outlet, so it has to stay fixed during a run.
 
-## The physics in six lines
+## Theoretical background
 
 | Quantity | Formula |
 |---|---|
@@ -71,7 +71,7 @@ On log-log axes both laws are straight lines: slope −1 for Poiseuille and −1
 
 Constants: D = 3 mm, L = 524 mm, ρ = 999 kg/m³, g = 9.81 m/s², ν = 1.0 × 10⁻⁶ m²/s, atmospheric pressure 101,500 Pa.
 
-## Data
+## Data and Processing
 
 All readings are in [`data/measurements.csv`](data/measurements.csv).
 
@@ -91,7 +91,7 @@ All readings are in [`data/measurements.csv`](data/measurements.csv).
 
 \* Point 11 was read on the mercury manometer and left out of the submitted report. See the re-analysis below.
 
-## Friction factor against Reynolds number
+## Result
 
 | # | U (m/s) | Re_D | ψ measured | ψ Poiseuille | ψ Blasius | Gap to Poiseuille |
 |---|---|---|---|---|---|---|
@@ -129,7 +129,7 @@ Fitting a straight line to ln ψ against ln Re gives ψ = K·Reⁿ:
 | 1–6 (Re 180–1,071) | ψ = 55.3 · Re^−0.978 | 0.996 | Almost exactly Poiseuille (64 · Re^−1) |
 | 7–10 (Re 1,591–2,780) | ψ = 0.0037 · Re^+0.34 | 0.76 | Not a turbulent law: ψ goes *up* at the last points. Descriptive only |
 
-## Interpretation
+## Discussion
 
 **The laminar regime is confirmed.** Points 1–6 sit on Poiseuille's line within 2.7 % on average (worst case 7.1 % at Re ≈ 314). That is the same size as our reading uncertainty (next section), so the agreement is as good as this setup can show.
 
@@ -170,7 +170,7 @@ Two other limits worth knowing:
 - **Water temperature.** We used ν ≈ 1.0 × 10⁻⁶ m²/s (water at about 20 °C), but the room was at 17.5 °C and we did not measure the water itself. At 17.5 °C, ν is about 6–7 % higher, which would lower every Re by the same amount. ψ itself does not depend on ν, but its comparison with 64/Re does.
 - **Ten points.** Only two points fall in the interesting range between Re 1,100 and 2,000.
 
-## Repository layout
+## Files
 
 ```
 ├── README.md                 this report
@@ -180,7 +180,7 @@ Two other limits worth knowing:
 └── figures/                  SVG charts, rig sketch, original Excel charts
 ```
 
-## Sources
+## References
 
 1. O. Reynolds (1883). *An experimental investigation of the circumstances which determine whether the motion of water shall be direct or sinuous, and of the law of resistance in parallel channels.* Philosophical Transactions of the Royal Society of London, 174, 935–982.
 2. H. Blasius (1913). *Das Ähnlichkeitsgesetz bei Reibungsvorgängen in Flüssigkeiten.* Forschungsheft 131, VDI, Berlin.
